@@ -1,0 +1,333 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Marky.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="bubble-header">
+    <span class="brand">Marky.</span>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#home" class="active" aria-current="page">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+        <g class="icon-burger">
+          <path d="M3.6 6.4h16.8M3.6 12h16.8M3.6 17.6h16.8"
+                fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" />
+        </g>
+        <g class="icon-close">
+          <path d="M6.2 6.2l11.6 11.6M17.8 6.2L6.2 17.8"
+                fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" />
+        </g>
+      </svg>
+    </button>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+      <a href="#home" class="active" aria-current="page">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="layout" id="home">
+    <!-- ---- left profile frame ---- -->
+    <aside class="profile" aria-label="Profile">
+      <div class="profile-photo">
+        <img src="profile.jpg" alt="Marky" width="104" height="104" />
+      </div>
+
+      <h2 class="profile-name">Mark Christopher Alcantara</h2>
+      <p class="profile-role">Technology &amp; Development</p>
+
+      <div class="profile-divider" aria-hidden="true"></div>
+
+      <dl class="profile-meta">
+        <div>
+          <dt>Based in</dt>
+          <dd>Philippines</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>Web Development · Technology · Digital Solutions</dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd class="status">Open to Opportunities</dd>
+        </div>
+      </dl>
+
+      <div class="profile-links">
+        <a href="#contact">Email</a>
+        <span aria-hidden="true">·</span>
+        <a href="#projects">Work</a>
+        <span aria-hidden="true">·</span>
+        <a href="#contact">Résumé</a>
+      </div>
+    </aside>
+
+    <!-- ---- hero ---- -->
+    <main class="hero">
+      <div class="hero-inner">
+        <p class="hero-kicker">Hi,</p>
+
+        <h1 class="hero-title">
+          I&rsquo;m <span class="hero-name">Marky</span><span class="hero-dot">.</span>
+        </h1>
+
+        <p class="hero-copy">
+          I enjoy exploring technology, building digital experiences,
+          and turning creative ideas into useful solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </main>
+    <div class="home-foot">
+      <span>Manila · GMT+8</span>
+      <span class="home-foot-mid" aria-hidden="true"></span>
+      <span>Portfolio 2026</span>
+    </div>
+  </div>
+
+  <!-- ---- about ---- -->
+  <section class="about" id="about" aria-label="About">
+    <div class="about-left">
+      <p class="about-eyebrow">
+        <span class="about-eyebrow-num">01</span>About
+      </p>
+
+      <h2 class="about-title">A little<br /><em class="about-title-em">about me</em></h2>
+
+      <p class="about-copy">
+        I&rsquo;m Mark Christopher Alcantara, a technology enthusiast who enjoys
+        experimenting, learning, and turning ideas into reality.
+      </p>
+
+      <div class="about-rule" aria-hidden="true"></div>
+    </div>
+
+    <div class="about-photo">
+      <img src="profile.jpg" alt="Mark Christopher Alcantara" width="300" height="300" />
+    </div>
+
+    <div class="journey">
+      <div class="journey-body">
+        <h3 class="journey-title">My Coding Journey</h3>
+
+        <ol class="journey-list">
+          <li>
+            <div class="journey-item">
+              <h4>The Early Days</h4>
+              <p>SA-MP scripting, game features, and learning through trial and error.</p>
+            </div>
+          </li>
+          <li>
+            <div class="journey-item">
+              <h4>Experimenting with Websites</h4>
+              <p>Building random ideas, exploring code, and discovering how websites work.</p>
+            </div>
+          </li>
+          <li>
+            <div class="journey-item">
+              <h4>The AI Era</h4>
+              <p>Exploring AI-assisted coding and vibe coding to bring ideas to life.</p>
+            </div>
+          </li>
+          <li>
+            <div class="journey-item">
+              <h4>What&rsquo;s Next</h4>
+              <p>Continuously learning, experimenting, and building meaningful projects.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="journey-visual">
+        <blockquote class="quote">
+          <p class="quote-text">
+            &ldquo;If I can imagine it, I want to see if I can build it.&rdquo;
+          </p>
+          <cite class="quote-author">&mdash; Marky</cite>
+        </blockquote>
+      </div>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card">
+        <img
+          class="about-card-icon"
+          src="maze.gif"
+          alt=""
+          width="640"
+          height="640"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="about-card-copy">
+          <h3 class="about-card-title">Curious Mind</h3>
+          <p class="about-card-text">Always exploring ideas</p>
+        </div>
+      </div>
+      <div class="about-card">
+        <img
+          class="about-card-icon"
+          src="eye-vision.gif"
+          alt=""
+          width="640"
+          height="640"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="about-card-copy">
+          <h3 class="about-card-title">Hyperfocus</h3>
+          <p class="about-card-text">Deep focus on exciting projects</p>
+        </div>
+      </div>
+      <div class="about-card">
+        <img
+          class="about-card-icon"
+          src="multitasking.gif"
+          alt=""
+          width="640"
+          height="640"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="about-card-copy">
+          <h3 class="about-card-title">Multitasker</h3>
+          <p class="about-card-text">Many interests and ideas</p>
+        </div>
+      </div>
+      <div class="about-card">
+        <img
+          class="about-card-icon"
+          src="html.gif"
+          alt=""
+          width="640"
+          height="640"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="about-card-copy">
+          <h3 class="about-card-title">Vibe Coder</h3>
+          <p class="about-card-text">Building with AI assistance</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-rule about-rule-end" aria-hidden="true"></div>
+
+    <div class="about-foot">
+      <span>Always learning</span>
+      <span class="about-foot-mid" aria-hidden="true"></span>
+      <span>Open to new ideas</span>
+    </div>
+  </section>
+
+  <!-- ---- skills ---- -->
+  <section class="skills" id="skills" aria-label="Skills">
+    <p class="skills-eyebrow">
+      <span class="about-eyebrow-num">02</span>Skills
+    </p>
+
+    <div class="skills-head">
+      <h2 class="skills-title">What I<br /><em class="about-title-em">work with</em></h2>
+
+      <p class="skills-copy">
+        The tools and habits I keep coming back to — from plain HTML to
+        AI-assisted builds.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+      <article class="skill-card skill-card-wide">
+        <p class="skill-kicker">01 · Core toolkit</p>
+        <h3 class="skill-title">Programming Languages</h3>
+
+        <ul class="lang-list">
+          <li>
+            <span class="lang-name">HTML &amp; CSS</span>
+            <span class="lang-note">Used in web development</span>
+          </li>
+          <li>
+            <span class="lang-name">JavaScript</span>
+            <span class="lang-note">Web programming</span>
+          </li>
+          <li>
+            <span class="lang-name">Python</span>
+            <span class="lang-note">General-purpose programming</span>
+          </li>
+          <li>
+            <span class="lang-name">Luau</span>
+            <span class="lang-note">Game scripting</span>
+          </li>
+          <li>
+            <span class="lang-name">PAWN</span>
+            <span class="lang-note">SA-MP scripting</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <p class="skill-kicker">02 · Frameworks</p>
+        <h3 class="skill-title">Frameworks &amp; Technologies</h3>
+
+        <ul class="skill-tags">
+          <li>React <span class="tag-note">Explored</span></li>
+          <li>Next.js <span class="tag-note">Explored</span></li>
+          <li>Tailwind CSS <span class="tag-note">Explored</span></li>
+          <li>Node.js <span class="tag-note">Explored</span></li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <p class="skill-kicker">03 · Tools</p>
+        <h3 class="skill-title">Development Tools</h3>
+
+        <ul class="skill-tags">
+          <li>VS Code</li>
+          <li>OpenCode</li>
+          <li>Git</li>
+          <li>GitHub</li>
+          <li>Figma</li>
+          <li>Blender</li>
+        </ul>
+      </article>
+
+      <article class="skill-card">
+        <p class="skill-kicker">04 · Approach</p>
+        <h3 class="skill-title">Development Approach</h3>
+
+        <ul class="skill-tags">
+          <li>AI-Assisted Coding</li>
+          <li>Vibe Coding</li>
+          <li>Research</li>
+          <li>Debugging</li>
+          <li>Experimentation</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
