@@ -119,6 +119,10 @@ const revealNodes = [
   '.skills-title',
   '.skills-copy',
   '.skills-grid .skill-card',
+  '.projects-eyebrow',
+  '.projects-title',
+  '.projects-copy',
+  '.project-list .project-row',
 ].flatMap((selector) => [...document.querySelectorAll(selector)]);
 
 if (revealNodes.length) {

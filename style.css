@@ -474,7 +474,8 @@ body {
 
 /* quiet sign-off line that mirrors the home footer */
 .about-foot,
-.skills-foot {
+.skills-foot,
+.projects-foot {
   grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
@@ -499,12 +500,15 @@ body {
 }
 
 .about-foot-mid,
-.skills-foot-mid {
+.skills-foot-mid,
+.projects-foot-mid {
   flex: 1 1 24px;
   min-width: 24px;
   height: 1px;
   background: linear-gradient(90deg, rgba(176, 125, 79, 0.25), transparent);
 }
+
+.projects-foot { margin-top: clamp(16px, 2vh, 26px); }
 
 /* four wide cards under the journey: two on the left, two on the right */
 .about-cards {
@@ -720,6 +724,155 @@ body {
   color: var(--mocha);
 }
 
+/* ---------- projects ---------- */
+.projects {
+  width: var(--shell);
+  margin: 0 auto;
+  padding: clamp(36px, 6vh, 88px) 0 clamp(40px, 7vh, 96px);
+}
+
+.projects-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+  column-gap: clamp(32px, 6vw, 100px);
+  align-items: end;
+  margin-bottom: clamp(26px, 4vh, 48px);
+}
+
+.projects-copy {
+  margin: 0 0 clamp(6px, 0.8vw, 12px);
+  max-width: 36ch;
+  font-size: clamp(15px, 1.05vw, 19px);
+  line-height: 1.72;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+
+/* index-style list: number, name + note + tags, then a status or link */
+.project-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(61, 42, 28, 0.14);
+}
+
+.project-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: clamp(32px, 2.6vw, 48px) minmax(0, 1fr) minmax(0, 0.3fr);
+  column-gap: clamp(16px, 2vw, 40px);
+  align-items: start;
+  padding: clamp(20px, 2.1vw, 32px) clamp(6px, 1vw, 16px);
+  border-bottom: 1px solid rgba(61, 42, 28, 0.14);
+  transition: background-color 0.35s var(--ease);
+}
+
+/* thin caramel accent that appears on hover */
+.project-row::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--caramel);
+  opacity: 0;
+  transition: opacity 0.35s var(--ease);
+}
+
+.project-row:hover {
+  background: rgba(246, 236, 221, 0.42);
+}
+
+.project-row:hover::before {
+  opacity: 1;
+}
+
+.project-num {
+  padding-top: 0.42em;
+  font-size: clamp(11px, 0.72vw, 12.5px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+}
+
+.project-body { min-width: 0; }
+
+.project-name {
+  margin: 0;
+  font-family: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  font-size: clamp(21px, 1.8vw, 32px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--espresso);
+  transition: color 0.3s var(--ease);
+}
+
+.project-row:hover .project-name {
+  color: var(--mocha);
+}
+
+.project-text {
+  margin: clamp(7px, 0.7vw, 11px) 0 0;
+  max-width: 58ch;
+  font-size: clamp(13.5px, 0.92vw, 16px);
+  line-height: 1.66;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: clamp(12px, 1.2vw, 16px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-tags li {
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(122, 82, 48, 0.2);
+  font-size: clamp(10.5px, 0.68vw, 12px);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--mocha);
+}
+
+.project-meta {
+  justify-self: end;
+  padding-top: 0.5em;
+  text-align: right;
+}
+
+.project-link,
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: clamp(10.5px, 0.68vw, 12px);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.project-link {
+  color: var(--caramel);
+  text-decoration: none;
+  transition: color 0.3s var(--ease);
+}
+
+.project-link:hover { color: var(--mocha); }
+
+.project-arrow { transition: transform 0.3s var(--ease); }
+
+.project-link:hover .project-arrow { transform: translate(2px, -2px); }
+
+.project-status { color: var(--ink-faint); }
+
 .journey-title {
   margin: 0 0 clamp(14px, 1.5vw, 22px);
   font-size: clamp(16px, 1.15vw, 21px);
@@ -790,7 +943,8 @@ body {
 
 /* small numbered label above the big title */
 .about-eyebrow,
-.skills-eyebrow {
+.skills-eyebrow,
+.projects-eyebrow {
   display: flex;
   align-items: center;
   gap: clamp(8px, 0.8vw, 12px);
@@ -818,7 +972,8 @@ body {
 }
 
 .about-title,
-.skills-title {
+.skills-title,
+.projects-title {
   margin: 0;
   text-align: left;
   font-family: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
@@ -1210,6 +1365,26 @@ body {
   .skills-copy { margin: 0; }
   .skills-grid { grid-template-columns: 1fr; }
   .skill-card-wide { grid-column: auto; }
+
+  .projects { width: min(calc(100% - 24px), 34rem); }
+  .projects-head {
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+    align-items: start;
+  }
+  .projects-copy { margin: 0; }
+  .project-row {
+    grid-template-columns: clamp(26px, 6vw, 34px) minmax(0, 1fr);
+    column-gap: 12px;
+    padding: 20px 6px;
+  }
+  .project-meta {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 14px;
+    padding-top: 0;
+    text-align: left;
+  }
 }
 
 /* phones: one card per row so the labels stay on one line */
