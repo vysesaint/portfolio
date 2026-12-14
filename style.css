@@ -473,7 +473,8 @@ body {
 }
 
 /* quiet sign-off line that mirrors the home footer */
-.about-foot {
+.about-foot,
+.skills-foot {
   grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
@@ -488,7 +489,17 @@ body {
   color: rgba(61, 42, 28, 0.42);
 }
 
-.about-foot-mid {
+.skills-foot { margin-top: clamp(14px, 1.8vh, 22px); }
+
+/* closing hairline at the end of a section */
+.skills-rule {
+  height: 1px;
+  margin-top: clamp(28px, 4vh, 52px);
+  background: rgba(61, 42, 28, 0.14);
+}
+
+.about-foot-mid,
+.skills-foot-mid {
   flex: 1 1 24px;
   min-width: 24px;
   height: 1px;
